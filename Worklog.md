@@ -1,5 +1,8 @@
 ## Worklog (keeping track of what I've done each day)
 
+* 3/9/2020
+	* Updated settings page layout slightly
+	* When registration flow ends we now present a URL which can be given to others to help them register with their mattermost server
 * 3/8/2020
 	* Refactored registration flow!
 	* User can now provide their own mattermost details (it was being stored before, but provided automatically)
