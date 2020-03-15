@@ -20,6 +20,5 @@
 	• Slack integration (SHOULD WORK, NEED TO TEST)
 	• Ability to "save/share" specific mattermost configurations, or generate a link that lets others use the same configuration, this way people wont have to individually type in the webhook, url, port etc if they're on the same server
 		○ This was working, removed in new oauth flow branch, need to rebuild
-	• UI Improvements
-Literally everything is ugly
+	• UI Improvements, Literally everything is ugly
 	• MOVE THIS TO ISSUES
