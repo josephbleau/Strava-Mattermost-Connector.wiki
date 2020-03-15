@@ -4,7 +4,7 @@
 	* Fixed configuration and registration flow
 Uses code-based verification (code is sent to user on MM)	
 	* Added back settings code sharing so MM server details can be shared between users
-        * API token provided to java strava is now stored in redis, still need token refresh logic
+	* API token provided to java strava is now stored in redis, still need token refresh logic
 * 3/14/2020 (branch: auth_flow)
 	* Got spring security oauth authentication flow working with Strava and my application. Flows are currently busted, but we can auth now and hold on to the principal containing their api token and athlete id. Fixing the flows will be a little tedius but overall straight forward at this point! Needed to write considerably less custom code than I expected, only needed to implement a OAuth2UserService for creating the Authentication object with the attributes I wanted.
 	* Started refactoring the verification/config flow, we're now sending codes to the user on MM via dm instead of sending a link to click
