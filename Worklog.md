@@ -1,11 +1,11 @@
 ## Worklog (keeping track of what I've done each day)
 
-* 3/11/2020 (branch: auth_flow)
-	* Banged head against Spring Security architecture trying to understand how to do an Oauth flow that was not just "working", but done in a way that is idomatically spring-like, using the existing Spring Security.
-* 3/12/2020 (branch: auth_flow)
-	* Progress! Using Spring Security OAuth2 client support I am able to redirect to Strava and back to our application when a protected resource is accessed. Next step is to understand how to put an AuthenticationProvider in place that will take the code returned and associate it with a user in our Redis repository.
 * 3/14/2020 (branch: auth_flow)
 	* Got spring security oauth authentication flow working with Strava and my application. Flows are currently busted, but we can auth now and hold on to the principal containing their api token and athlete id. Fixing the flows will be a little tedius but overall straight forward at this point! Needed to write considerably less custom code than I expected, only needed to implement a OAuth2UserService for creating the Authentication object with the attributes I wanted.
+* 3/12/2020 (branch: auth_flow)
+	* Progress! Using Spring Security OAuth2 client support I am able to redirect to Strava and back to our application when a protected resource is accessed. Next step is to understand how to put an AuthenticationProvider in place that will take the code returned and associate it with a user in our Redis repository.
+* 3/11/2020 (branch: auth_flow)
+	* Banged head against Spring Security architecture trying to understand how to do an Oauth flow that was not just "working", but done in a way that is idomatically spring-like, using the existing Spring Security.
 * 3/9/2020
 	* Updated settings page layout slightly
 	* When registration flow ends we now present a URL which can be given to others to help them register with their mattermost server
