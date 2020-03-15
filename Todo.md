@@ -22,3 +22,4 @@
 		○ This was working, removed in new oauth flow branch, need to rebuild
 	• UI Improvements
 Literally everything is ugly
+	• MOVE THIS TO ISSUES
