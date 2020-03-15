@@ -5,7 +5,7 @@
 * 3/12/2020 (branch: auth_flow)
 	* Progress! Using Spring Security OAuth2 client support I am able to redirect to Strava and back to our application when a protected resource is accessed. Next step is to understand how to put an AuthenticationProvider in place that will take the code returned and associate it with a user in our Redis repository.
 * 3/11/2020 (branch: auth_flow)
-	* Banged head against Spring Security architecture trying to understand how to do an Oauth flow that was not just "working", but done in a way that is idomatically spring-like, using the existing Spring Security.
+	* Banged head against Spring Security architecture trying to understand how to do an Oauth flow that was not just "working", but done in a way that is idomatically spring-like, using Spring Security.
 * 3/9/2020
 	* Updated settings page layout slightly
 	* When registration flow ends we now present a URL which can be given to others to help them register with their mattermost server
