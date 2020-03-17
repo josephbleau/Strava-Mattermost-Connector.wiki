@@ -1,5 +1,7 @@
 ## Worklog (keeping track of what I've done each day)
 
+* 3/16/2020
+	* Implemented token refreshing. The same oauth token used to authenticate the user is used to make strava api callouts and even if it expired, so if a user authenticates and then two days later the token expires the strava callouts will fail. I've implemented a simple token refresh callout service.
 * 3/15/2020 (merged back to master)
 	* Fixed configuration and registration flow
 Uses code-based verification (code is sent to user on MM)	
