@@ -1,7 +1,11 @@
 ## Worklog (keeping track of what I've done each day)
 
+* 3/18/2020
+	* Use redis template (spring data) instead of jedis directly. 
 * 3/16/2020
 	* When a user authenticates they do so over OAuth and we store their current token in Redis to be used whenever we need to make a Strava API call for that user. These tokens expire, and unless the user revisted the application and re-authenticated the token would be invalid. I implemented a simple refresh service and the app now checks if the token is expired before attempting strava callouts, and if it is expired it refreshes it and stores the new token in redis.
+* 3/17/2020
+	*Implemented token refreshing. The same oauth token used to authenticate the user is used to make strava api callouts and even if it expired, so if a user authenticates and then two days later the token expires the strava callouts will fail. I've implemented a simple token refresh callout service.
 * 3/15/2020 (merged back to master)
 	* Fixed configuration and registration flow
 Uses code-based verification (code is sent to user on MM)	
