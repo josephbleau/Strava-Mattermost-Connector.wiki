@@ -1,5 +1,7 @@
 ## Worklog (keeping track of what I've done each day)
-
+* 3/19/2020
+	* Updated stylesheet so that it sorta follows Strava theme 
+	* Application now creates an event subscription on startup, this is cool because it means I can switch which app strava is targeting (my local or the heroku app) pretty easily.
 * 3/18/2020
 	* Use redis template (spring data) instead of jedis directly. 
 * 3/17/2020
