@@ -1,4 +1,8 @@
 ## Worklog (keeping track of what I've done each day)
+* 3/21/2020
+	* Updated the layout of the message that gets posted to MM
+* 3/20/2020
+	* Add configuration options so that users can specify what types of activities to share
 * 3/19/2020
 	* Updated stylesheet so that it sorta follows Strava theme 
 	* Application now creates an event subscription on startup, this is cool because it means I can switch which app strava is targeting (my local or the heroku app) pretty easily.
